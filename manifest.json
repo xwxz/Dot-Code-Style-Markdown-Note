@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Markdown 笔记",
+  "version": "1.0.0",
+  "description": "本地 Markdown 笔记应用，支持文件夹管理、实时预览",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Markdown 笔记",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>生成图标</title>
+</head>
+<body>
+  <canvas id="c16" width="16" height="16"></canvas>
+  <canvas id="c48" width="48" height="48"></canvas>
+  <canvas id="c128" width="128" height="128"></canvas>
+  <script>
+    function drawIcon(canvas, size) {
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#0a0a0a';
+      ctx.fillRect(0, 0, size, size);
+      
+      // 绘制 M 字母
+      ctx.fillStyle = '#33ff33';
+      ctx.font = `bold ${size * 0.7}px monospace`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('M', size/2, size/2);
+    }
+    
+    [16, 48, 128].forEach(size => {
+      const c = document.getElementById('c' + size);
+      drawIcon(c, size);
+      console.log(c.toDataURL());
+    });
+  </script>
+</body>
+</html>
